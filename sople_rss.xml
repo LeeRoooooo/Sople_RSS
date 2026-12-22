@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:58:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:50:57 +0000</lastBuildDate>
     <item>
       <title>[AI뉴스] 2026.12.22 주요국 피지컬 AI 전략의 전개와 ...</title>
       <link>https://sople.me/newsroom/news-list/360299?newsType=policy</link>
@@ -18,7 +18,7 @@ AI 정책 뉴스
 
 산업연구원은 주요국의 피지컬 AI 정책 동향과 한국의 정책 방향을 살펴본 보고서를 발표하였다. - 생성형 AI가 언어와 이미지의 영역에서 발전해 오는 동안 피지컬 AI는 로봇과 설비가 물리 세계를 스스로 인식하고 판단해 움직이도록 하면서 산업 경쟁의 무게중심을 제조 현장으로 옮기고 있음. 2025년 세계 산업용 로봇 설치 대수는 60만 대를 넘어섰고, 이 가운데 약 59%가 중국에 설치되었음. 다만 성장 속도는 서비스 로봇이 더 빠르고 경쟁력의 원천도 달라 산업용 로봇에서 앞선 나라가 서비스 로봇과 휴머노이드에서도 앞선다고 장담하기 어려움. - 주요국은 2025년 이후 1년 사이에 피지컬 AI를 국가 전략의 핵심 의제로 격상하였음. 정책의 경로는 각국의 산업 기반에 따라 뚜렷하게 갈림. 미국은 별도의 로봇 전략 없이 AI 행동 계획의 제조 기술 투자와 외국산 로봇에 대한 안보 규제를 결합하고, EU는 Apply AI 전략에서 로봇을 중점 분야로 지정하는 한편 기계류 안전 규범을 먼저 정비하고 있음. 일본은 2040년 AI 로봇 1,000만 대 도입과 세계 시장 점유율 30% 이상을 목표로 한 AI 로보틱스 전략을 수립하였고, 중국은 제15차 5개년 계획에서 체화지능(具身智能)을 6대 미래 산업의 하나로 지정하였음. - 주요국 정책에서는 정량 목표에 기반한 실행 관리, 로봇 기초 모델과 현장 데이터의 공공 기반화, 공공 수요를 통한 초기 시장 형성, 공급망 안보와의 결합, 안전·인증 기준의 시장 진입 요건화라는 공통 흐름이 확인됨. 한국은 피지컬 AI를 3대 메가 프로젝트의 하나로 정하고 2027년 예산안에서 관련 투자를 크게 늘렸음. 현재 정책은 제조 현장에서 쌓은 산업용 로봇의 강점을 키우는 데 무게가 실려 있는 만큼, 주요국의 흐름을 참고해 정책 범위를 서비스 로봇과 휴머노이드까지 넓혀 가는 방향을 검토할 필요가 있음.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360299?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 AI 확산이 부산지역 노동시장에 미...</title>
@@ -30,7 +30,7 @@ AI 확산이 부산지역 노동시장에 미친 영향-지역별 고용조사 �
 
 한국은행은 생성형 AI 확산이 부울경과 부산의 노동시장에 미친 영향을 분석한 보고서를 발표하였다. - 본 연구는 국가데이터처 지역별고용조사 마이크로데이터(2019년 상반기~2025년 상반기)를 이용하여 생성형 AI의 확산이 부산·울산·경남(이하 부울경), 그중에서도 부산의 노동시장에 미친 영향을 중심으로 분석하였음. 76개 산업에 AI가 잠재적으로 대신할 수 있는 업무의 비중을 측정하는 ‘AI 노출도’를 부여하고 노출도가 높은 산업과 낮은 산업의 고용 격차가 생성형 AI가 본격 확산된 2023년 이후 어떻게 달라졌는지를 산업×시군구×반기 셀 패널로 비교하였음.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360300?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 Network Spillovers ...</title>
@@ -42,7 +42,7 @@ Network Spillovers in Real Estate Project Financing: Evidence from South Korea
 
 한국은행은 한국 부동산 프로젝트파이낸싱(PF) 부실이 시장 참여자 간에 전파되는 양상과 시스템 위험을 분석한 보고서를 발표하였다. We study how distress in real estate project financing (PF) propagates across market participants. We construct a novel micro-level dataset of real estate PF projects in South Korea for 2024, including information on developers, construction firms, financial institutions, and their contractual relationships. Using a network-based framework, we conduct counterfactual simulations of shocks arising from the insolvency of a developer or construction company, as well as from reductions in PF lending by financial institutions. The results reveal sizable spillover effects and substantial heterogeneity across firm types, sectors, and geographical regions. Based on these results, we identify groups vulnerable to PF-related shocks and draw policy implications to address the systemic risks.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360301?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 국세청 미시데이터를 활용한 충북지역...</title>
@@ -54,7 +54,7 @@ AI 정책 뉴스
 
 한국은행은 충북의 근로소득 유출·입 규모와 근로자별 특성을 분석한 보고서를 발표하였다. - 근로소득의 지역 간 유출·입은 근로자의 근무지와 거주지가 분리되면서 발생하는 자연스러운 경제 현상으로, 지역 간 노동력의 효율적인 배분에 기여할 수 있음. 다만 근로소득은 가계의 구매력과 지역 내 소비를 연결하는 주요 경로인 만큼, 유출·입 규모와 구조에 따라 지역경제에 미치는 영향이 달라질 수 있어 정책 수립 시 중요하게 고려할 필요가 있음. 이에 본고에서는 국세청 국세통계센터 근로소득 연말정산 기초자료(microdata)를 활용하여 충북의 근로소득 유출·입 규모와 근로자별 특성을 분석하였음. 특히 본점일괄납부제도 등에 따른 원천지와 실제 근무지 간 불일치를 확률적으로 보정하여 추정의 정확성을 높였음.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360302?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 동남아시아 지역 문화콘텐츠 발굴과 ...</title>
@@ -66,7 +66,7 @@ AI 정책 뉴스
 
 대외경제정책연구원은 한국과 아세안의 지속 가능한 문화콘텐츠 협력 확대 방안과 정책 대안을 모색한 보고서를 발표하였다. - 본 연구는 한국과 아세안의 창작 자산을 제작·유통과 후속 사업화로 연결하여 지속 가능한 문화콘텐츠 협력을 확대하는 방안을 제시함. 이를 위해 태국·베트남·인도네시아·필리핀의 여덟 개 콘텐츠 사례에 분야, 원천 IP, 플랫폼, 가치사슬, 사업화·협력 성과, 협력 조건에 관한 여섯 가지 공통 비교 질문을 적용하였음. 분석에는 정부·산업 기관의 정책·사업 자료, 기업·플랫폼의 공개 자료 및 태국·인도네시아 현지 면담을 활용하였음. - 분석 결과에 기초한 협력 모델은 한국 IP 현지화, 공동 원안·제작, 현지 원천 IP 확장의 세 가지로 구분됨. 각 유형에서는 현지의 창작·제작 역량이 서로 다른 방식으로 활용됨. 서사 중심 콘텐츠는 원작의 각색과 영상 제작, 방송·OTT 유통을 연결하며, 캐릭터 중심 콘텐츠는 라이선싱·제조·판매를 통해 게임·상품·체험 등으로 활용 범위를 넓힘. 현지 원천 IP의 확장 사례는 향후 한-아세안 공동 사업에 활용할 수 있는 사업화 경로를 보여주며, 영상화에 대한 관심이 원작 출판물의 소비로 환류하는 관계도 확인됨. - 이러한 차이는 협력 사업의 지원 방식과 성과 기준에 반영되었음. 파트너 매칭은 영상 제작·유통뿐 아니라 출판·라이선싱·제조·판매 등 프로젝트 수행에 필요한 기능을 연결하도록 설계하였음. 성과는 시장 확산과 함께 원천 IP의 후속 활용, 참여자의 보상, 창작·제작 활동의 지속성을 평가하도록 하였음. 권리 관계와 규제 대응, 문화적 적합성, 개발금융, 수행 역량 및 파트너십은 사업의 실행 조건으로 구체화하였음. 양자 협력과 소다자 협력 역시 프로젝트에 필요한 자산과 기능에 따라 선택하도록 제안하였음. - 핵심 정책 대안은 ‘한-아세안 문화콘텐츠 협력 허브(K-ACCCH)’임. 비전은 ‘공동 창작과 공정한 성과 공유를 통한 한-아세안 문화콘텐츠 동반 성장’이며, 정책 목표는 원천 IP와 후속 활용 기반의 축적, 창작·제작 역량과 지속적인 고용 확대, 공동 시장과 수익의 창출임. 허브는 정보·매칭, 표준·권리, 개발 지원, 평가·확장의 네 가지 기능을 수행함. 이를 ‘창작자 피칭·매칭 플랫폼’, ‘IP 공동 개발·사업화 트랙’, ‘한-아세안 콘텐츠 마켓’의 세 가지 운영 프로그램으로 연결하여 개발 성과가 제작·투자·유통과 후속 활용으로 이어지도록 하였음. - 우선 추진 사업은 두 가지 공통 기반 사업과 네 가지 시범 사업으로 구성하였음. 공통 기반은 ‘문화콘텐츠 정책·사업 개발 대화’와 ‘공동 권리·계약·매칭 지원’임. ‘원천 IP 공동 개발·확장 랩’은 신규 원안과 기존 IP의 각색·캐릭터 활용을 개발 계획, 파일럿 및 상품 시제품으로 구체화함. ‘베트남 공동 개발·현지화 지원’은 현지화와 공동 원안 개발을 통한 영화 프로젝트를 지원함. ‘필리핀 서사 IP·애니메이션 공동 개발’은 서사 자산의 애니메이션화와 원작 출판물의 후속 활용을 연결함. ‘태국 IP 기반 공연·상품·관광 연계 실증’은 이용 허락을 확보한 IP를 공연·상품·관광과 결합하는 사업 방식을 검증함. - 운영 체계는 한국과 아세안 관계 기관의 공동 협의와 전문 기관·참여 기업의 사업 수행을 결합하도록 제안하였음. 한-아세안센터는 국제 협력과 정책 조정을, 한국콘텐츠진흥원은 산업 실무와 사업 연계를 담당하는 구조임. 재원은 사업 단계와 목적에 맞추어 공공 지원과 민간 투자를 연계함. 사업 종료 이후에는 책임 기관이 2년간 성과를 추적하고, 그 결과를 후속 지원과 운영 기준의 개선에 반영하도록 하였음.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360303?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 미국의 다자주의 기조와 제10대 U...</title>
@@ -78,7 +78,7 @@ AI 정책 뉴스
 
 대외경제정책연구원은 미국의 다자주의 기조와 제10대 UN 사무총장 선거 전망을 살펴본 보고서를 발표하였다. □ [미국의 다자주의 기조 변화] 트럼프 2기 행정부는 국제기구 탈퇴, 원조 조건 강화, 분담금 압박을 통해 다자협력을 자국의 국익과 가치에 맞춰 선별적으로 재편하고 있음. - 2026년 1월 66개 국제기구 탈퇴를 발표하였으나 이들 기구에 대한 기여금은 전체의 약 5%(FY2024)에 불과하며, 실제 감축은 전면 탈퇴 대상이 아닌 대형 기구에 집중됨. - DEI 등 포용성 관련 지원 활동을 제한하는 대외원조 규칙을 국제기구 자발적 기여금에도 적용하고, 국익 및 국가안보와의 연계를 강화함. - UN에는 평화·안보와 인명구호 중심의 ‘기본으로의 복귀’를 요구하고 있으며, 2026년 9월 분담금 일부를 납부하였으나 미납액은 여전히 약 42억 달러에 달해, 재정기여를 UN 개혁의 압박 수단으로 사용하고 있음. □ [제10대 UN 사무총장 선거] 10차례의 예비투표에도 모든 후보가 1개 이상 상임이사국의 반대에 직면하여, 현 사무총장의 임기 만료(12월 31일)를 앞두고 선출이 교착 상태에 있음. - 제10차 예비투표에서 그린스판(코스타리카)이 ‘권장’ 11표로 선두를 유지하였으나 상임이사국 2개국이 ‘비권장’ 표를 행사하였으며, 해당국은 미국과 러시아로 추정됨. - 누세이베(UAE)는 ‘권장’ 8표로 추천 요건(9표)에 미달하였음에도 불구하고, 상임이사국의 ‘비권장’ 표가 3표에서 1표로 줄어 유력한 대안 후보로 부상하였으나, 영국의 반대로 교착이 지속되는 것으로 알려짐. - 제11차 예비투표가 12월 16일로 예정된 가운데 극적인 합의가 이루어질지 주목할 필요가 있음. - 교착이 지속될 경우 제3의 후보 물색이나 현직자의 한시적 임기 연장 등 정치적 타협이 불가피할 전망임. □ [시사점] UN 개혁은 기술적 효율화를 넘어 다자주의의 의제와 비용을 누가 결정하는가의 문제로 전환되고 있으며, 사무총장 선출도 미국의 수용 여부가 관건임. - 미국의 다자 관여 원칙은 장기적·포괄적 호혜성에서 사안별 손익을 따지는 구체적 호혜성으로 전환된 것으로 평가됨. - 차기 사무총장은 누가 선출되든 미국의 개혁 압박과 회원국 간 부담 배분 논쟁에 동시에 직면할 전망임.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360304?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 중국 15·5 계획과 미래산업: 수...</title>
@@ -90,7 +90,7 @@ AI 정책 뉴스
 
 산업연구원은 중국 수소산업의 시장 도입과 향후 산업화 과제를 살펴본 보고서를 발표하였다. - 중국 수소산업은 재생에너지 기반 수소 생산과 인프라 구축이 확대되면서 공학적 검증 단계에서 시장 도입 단계로 점차 이동 - 15·5 시기 수소정책은 재생에너지 기반 수소 생산 확대, 저장·운송 인프라 확충, 응용 시장 형성을 병행하고, 지원체계도 실제 이용실적과 지역별 수요를 반영하는 방향으로 전개 - 종합하면, 중국 수소산업의 향후 산업화는 생산능력 자체의 확대보다 생산된 수소를 안정적으로 이용할 수 있는 수요·인프라·사업모델을 함께 확보하는 것이 핵심</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360305?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 최근 소매판매 현황과 시사점  한국...</title>
@@ -102,7 +102,7 @@ AI 정책 뉴스
 
 한국경영자총협회는 - 올해 3분기까지 소매판매액 경상지수 누적 증가율은 전년동기대비 4.5%로 2022년(6.7%) 이후 가장 높은 수준을 기록 - 소매판매의 실질적인 수준을 파악할 수 있는 소매판매액 불변지수*의 올해 3분기 누적 증가율은 1.7%로 집계 - 3분기 소매판매액 경상지수 증가율(2.7%)이 지난 1분기(5.0%)와 2분기(6.0%)보다 둔화 - 3분기 소매판매액 경상지수는 총 15개 품목 중 차량연료, 의약품, 음식료품 등 11개 품목이 증가하고, 승용차, 가구, 서적？문구 등 4개 품목이 감소 - 3분기 소매판매액 불변지수는 총 15개 품목 중 승용차를비롯한 11개 품목이 감소해 경상지수와 차이를 보임 - 지난해 3분기 증가율이 가장 높았던 ‘승용차*’는 경상지수기준으로 올해 1분기(10.5%), 2분기(1.9%)까지 증가 흐름을 보였으나, 3분기 경상지수(-9.4%)와 불변지수(-11.3%) 모두 전 품목 중 가장 큰 폭으로 감소 - 3분기 소비 둔화의 주된 요인인 ‘승용차 소매판매 부진’은 국내승용차 판매 감소에 따른 것으로 분석됨 - 3분기 소매판매액 경상지수는 총 8개 업태 중 백화점, 무점포소매, 면세점 등 7개 업태가 증가했고 대형마트는 0.9% 감소 - 지난해 3분기 증가율이 가장 높았던 ‘승용차 및 연료 소매점*’은올해 3분기 경상지수 증가율이 0.2%에 그치고, 불변지수는 7.5% 감소하며 가장 부진 - ‘음식점 포함 소매판매액지수*’는 경상·불변지수 모두 모든 분기에서 소매판매액지수보다 증가율이 낮게 나타남</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360306?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 폭염의 비용을 누가 치르는가: 고용...</title>
@@ -114,7 +114,7 @@ AI 정책 뉴스
 
 한국은행은 폭염이 임시일용직의 고용·소득에 미치는 영향을 분석한 보고서를 발표하였다. - 기후변화로 폭염이 잦아지면서 근로자의 고용·소득에 미치는 영향에 대한 우려가 커지고 있음. 그동안 폭염 대응은 건강·안전에 중점을 두어 왔으나, 일당에 의존하는 임시일용직은 작업 시간이 단축·중단되면 소득까지 줄어들어 고용 형태에 따라 피해가 다를 수 있음. - 분석 결과, 폭염에 따른 소득 감소는 임시일용직에 집중되었음. 30℃ 이상인 날이 하루 늘면 임시일용직의 근로소득은 유의하게 줄었으나 상용직은 뚜렷한 변화가 없었음. 예컨대 2025년 수준의 폭염을 가정하면 임시일용직의 월 근로소득은 평년보다 약 5만 원(연간 약 60만 원) 줄어드는 것으로 시산됨. 시간당 근로소득은 어느 고용 형태에서도 유의한 변화가 없어, 폭염으로 인해 일할 시간과 근로 기회가 줄어들면서 소득이 감소한 것으로 보임. 산업별(건설업과 여타 산업), 작업장의 기온 노출 정도별로 나누어 보아도 근로 시간·소득 감소는 임시일용직에 집중되었음. - 지역별 고용 지표로 살펴본 결과, 이와 같은 폭염은 실제로 고용을 둔화시키는 것으로 나타났음. 30℃ 이상인 날이 하루 늘면 시군구 고용률은 약 0.014%p, 취업자 수 증가율은 약 0.05%p, 임시일용직 증가율은 약 0.12%p 낮아졌으며, 건설업·임시일용직 비중이 높은 지역에서 둔화 폭이 다소 컸음. - 폭염이 잦아질수록 이러한 영향은 확대될 수 있음. 기상청 전망대로 21세기 중반기(2041~60년) 전국의 폭염 일수가 연간 13.2~22.8일 늘어나면, 임시일용직의 근로소득은 3.2%까지 줄고 시군구 취업자 수 증가율은 1.1%p까지 낮아지는 것으로 시산됨. 폭염 노출이 큰 지역에서는 하락 폭이 더 클 수 있음. 본 연구는 폭염 대응 시 근로자의 건강·안전과 함께 고용·소득에 대한 영향도 고려할 필요가 있음을 시사함. 기후변화의 노동시장 및 거시경제에 대한 평가를 바탕으로 근로자, 기업 및 재정 간 부담의 균형을 꾀할 방안을 모색해 나가야 하겠음.</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360307?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[AI뉴스] 2026.12.22 한·중 간 반도체 무역의 추이 분석...</title>
@@ -126,187 +126,187 @@ AI 정책 뉴스
 
 산업연구원은 한·중 간 반도체 무역의 추이를 분석한 보고서를 발표하였다. - 우리나라 제1의 무역 상대국은 중국이며, 2025년 수출의 18.4%, 수입의 22.5%를 차지 - 우리나라 제1의 무역 품목은 반도체이며, 2025년 총수출의 24.5%, 총수입의 12.0%로 높은 비중을 차지 - 우리나라의 대중국 반도체 무역은 2025년 대중국 수출의 36.6%, 수입의 16.5%로, 전체 무역에 비해 더 높은 비중을 차지 - 대중국 전체 무역수지는 최근 3년간(2023~2025년) 연속 적자를 기록하였으나, 반도체 분야는 240억 달러 전후의 흑자를 시현 - 본고는 우리나라의 대중국 반도체 무역구조와 특징, 공급망 취약 분야 등을 검토하여 정책 시사점을 도출</description>
       <guid isPermaLink="false">https://sople.me/newsroom/news-list/360308?newsType=policy</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>[교양이연구소] 운전석에 사람이 사라졌다? 상하이...</title>
-      <link>https://sople.me/author/board/331840</link>
-      <guid isPermaLink="false">https://sople.me/author/board/331840</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:51:07 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 헌트릭스는 어떻게 블랙핑크보다 먼...</title>
       <link>https://sople.me/author/board/321723</link>
       <guid isPermaLink="false">https://sople.me/author/board/321723</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] '점점 멍청해지는 아이들'... ...</title>
       <link>https://sople.me/author/board/328575</link>
       <guid isPermaLink="false">https://sople.me/author/board/328575</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 박수 칠 때 떠나라… 뒷모습이 아...</title>
       <link>https://sople.me/author/board/330063</link>
       <guid isPermaLink="false">https://sople.me/author/board/330063</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] "속도 늦추자"는 AI 기업들, ...</title>
       <link>https://sople.me/author/board/333046</link>
       <guid isPermaLink="false">https://sople.me/author/board/333046</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 소용돌이냐 괴물이냐. 오디세우스의...</title>
       <link>https://sople.me/author/board/333436</link>
       <guid isPermaLink="false">https://sople.me/author/board/333436</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 가우디의 건축 세계와 창의성</title>
       <link>https://sople.me/author/board/333901</link>
       <guid isPermaLink="false">https://sople.me/author/board/333901</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 소녀시대도 못 채우던 공연장을, ...</title>
       <link>https://sople.me/author/board/335997</link>
       <guid isPermaLink="false">https://sople.me/author/board/335997</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] ‘7만전자'가 맞다고?...메모리...</title>
       <link>https://sople.me/author/board/339866</link>
       <guid isPermaLink="false">https://sople.me/author/board/339866</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 노아의 대홍수는 빙하호 붕괴가 일으켰다</title>
       <link>https://sople.me/author/board/332610</link>
       <guid isPermaLink="false">https://sople.me/author/board/332610</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 정직한 면발로 빚은 90년의 온기...</title>
       <link>https://sople.me/author/board/340301</link>
       <guid isPermaLink="false">https://sople.me/author/board/340301</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 원주에서 세계로, 생명을 지키는 ...</title>
       <link>https://sople.me/author/board/340271</link>
       <guid isPermaLink="false">https://sople.me/author/board/340271</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 여름을 식히던 기술로 AI 시대의...</title>
       <link>https://sople.me/author/board/340599</link>
       <guid isPermaLink="false">https://sople.me/author/board/340599</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 파이어를 한다고요? 3억은 입장권...</title>
       <link>https://sople.me/author/board/331554</link>
       <guid isPermaLink="false">https://sople.me/author/board/331554</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 실리콘밸리는 왜 데이터센터를 거부하나</title>
       <link>https://sople.me/author/board/340912</link>
       <guid isPermaLink="false">https://sople.me/author/board/340912</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 중국 황무지에서 나온 프리미엄 와...</title>
       <link>https://sople.me/author/board/340342</link>
       <guid isPermaLink="false">https://sople.me/author/board/340342</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] “우주는 운명을 개척하는 자의 것...</title>
       <link>https://sople.me/author/board/338254</link>
       <guid isPermaLink="false">https://sople.me/author/board/338254</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 돈과 권력이 있으면 무엇이든 할 ...</title>
       <link>https://sople.me/author/board/341954</link>
       <guid isPermaLink="false">https://sople.me/author/board/341954</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 원전 공론화, ‘영-무한대의 딜레...</title>
       <link>https://sople.me/author/board/340466</link>
       <guid isPermaLink="false">https://sople.me/author/board/340466</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 가장 빠른 스포츠카가 국도를 만났...</title>
       <link>https://sople.me/author/board/347063</link>
       <guid isPermaLink="false">https://sople.me/author/board/347063</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 호르무즈가 다시 묻는 에너지 안보</title>
       <link>https://sople.me/author/board/338667</link>
       <guid isPermaLink="false">https://sople.me/author/board/338667</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 대한민국 ‘커피의 도시’ 강릉을 ...</title>
       <link>https://sople.me/author/board/350231</link>
       <guid isPermaLink="false">https://sople.me/author/board/350231</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 세계 에너지 시장을 식혀주는 영천...</title>
       <link>https://sople.me/author/board/350237</link>
       <guid isPermaLink="false">https://sople.me/author/board/350237</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 세계 50여 개국의 공간을 채우는...</title>
       <link>https://sople.me/author/board/350826</link>
       <guid isPermaLink="false">https://sople.me/author/board/350826</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 걸그룹 노래에서 사라진 '사랑'....</title>
       <link>https://sople.me/author/board/344850</link>
       <guid isPermaLink="false">https://sople.me/author/board/344850</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 대마불사? '해고 불가' 젠슨 황</title>
       <link>https://sople.me/author/board/350752</link>
       <guid isPermaLink="false">https://sople.me/author/board/350752</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 자산이 충분한데, 파이어를 못 하...</title>
       <link>https://sople.me/author/board/340345</link>
       <guid isPermaLink="false">https://sople.me/author/board/340345</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 퇴계의 경(敬)사상과 마음 공부</title>
       <link>https://sople.me/author/board/339759</link>
       <guid isPermaLink="false">https://sople.me/author/board/339759</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 강판 한장에도 신분증이 있다? 🏭...</title>
       <link>https://sople.me/author/board/352040</link>
       <guid isPermaLink="false">https://sople.me/author/board/352040</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
     <item>
       <title>[교양이연구소] 돈과 명예 가졌지만 행복한가… 미...</title>
       <link>https://sople.me/author/board/350834</link>
       <guid isPermaLink="false">https://sople.me/author/board/350834</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:35 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[교양이연구소] 경주 최부자댁, 상생과 나눔의 경영학</title>
+      <link>https://sople.me/author/board/348647</link>
+      <guid isPermaLink="false">https://sople.me/author/board/348647</guid>
+      <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
